@@ -1,8 +1,8 @@
-# ESUCAR · App móvil (DSY1105)
+# ESUCAR · App móvil
 
 App Android para estudiantes y docentes de ESUCAR: material por unidad, consultas al docente, barra de progreso y descarga para revisar sin conexión.
 
-**Integrantes:** Karina Soto Muñoz · [Nombre Apellido] · [Nombre Apellido]
+**Integrantes:** Karina Soto Muñoz · Claudia Gonzalez
 
 **Estructura del repositorio:**
 
